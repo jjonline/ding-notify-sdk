@@ -1,0 +1,23 @@
+{
+  "name": "jjonline/ding-notify-sdk",
+  "description": "钉钉开放平台事件回调HTTP模式sdk的php版本",
+  "type": "library",
+  "license": "GPL-3.0-or-later",
+  "autoload": {
+    "psr-4": {
+      "jjonline\\DingNotifySdk\\": "src/"
+    }
+  },
+  "authors": [
+    {
+      "name": "Jea杨",
+      "email": "jjonline@jjonline.cn"
+    }
+  ],
+  "minimum-stability": "dev",
+  "require": {
+    "php": ">=7.0.0",
+    "ext-openssl": "*",
+    "ext-json": "*"
+  }
+}
