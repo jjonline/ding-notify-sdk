@@ -89,14 +89,14 @@ class MsgCrypt
             return array(true, null);
         }
 
-        return array(false, $xml_content);
+        return array(true, $xml_content);
     }
 
     /**
      * 生成随机字符串
      * @return string
      */
-    private function getRandomStr(): string
+    public function getRandomStr(): string
     {
         $str     = '';
         $str_pol = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyl';
